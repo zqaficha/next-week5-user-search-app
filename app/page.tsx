@@ -109,7 +109,6 @@ export default function Page() {
       } min-h-screen w-full bg-[#f6f8ff] px-4 pb-20 pt-12 transition-colors duration-200 dark:bg-[#141d2f]`}
     >
       <div className="mx-auto max-w-[730px]">
-        {/* Header */}
         <header className="flex items-center justify-between">
           <h1 className="text-[26px] font-bold text-[#222731] dark:text-white">
             devfinder
@@ -123,7 +122,6 @@ export default function Page() {
               <p className="text-[13px] font-bold tracking-[2.5px] text-[#4b6a9b]">
                 {isDark ? "LIGHT" : "DARK"}
               </p>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={isDark ? "/assets/icon-sun.svg" : "/assets/icon-moon.svg"}
                 alt={isDark ? "light mode" : "dark mode"}
@@ -132,9 +130,7 @@ export default function Page() {
           </button>
         </header>
 
-        {/* Search */}
         <div className="relative mt-[35px] rounded-[15px] bg-white shadow-[0_16px_30px_-10px_rgba(70,96,187,0.2)] dark:bg-[#1e2a47]">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/assets/icon-search.svg"
             alt="Search"
@@ -164,11 +160,8 @@ export default function Page() {
           </button>
         </div>
 
-        {/* User card */}
         <div className="mt-6 rounded-[15px] bg-[#fefefe] p-6 text-[#4b6a9b] shadow-[0_16px_30px_-10px_rgba(70,96,187,0.2)] dark:bg-[#1e2a47] dark:text-white sm:p-12">
-          {/* Top row */}
           <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:items-start sm:gap-[37px] sm:text-left">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={user?.avatar_url || "/assets/583231.png"}
               alt="avatar"
@@ -196,7 +189,6 @@ export default function Page() {
             </div>
           </div>
 
-          {/* Stats */}
           <div className="mt-8 flex flex-col items-start justify-around gap-4 rounded-[10px] bg-[#f6f8ff] px-8 py-4 text-left dark:bg-[#141d2f] sm:flex-row sm:items-center sm:text-center">
             {[
               { label: "Repos", value: user?.public_repos ?? 0 },
