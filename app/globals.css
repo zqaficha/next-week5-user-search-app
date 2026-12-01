@@ -20,7 +20,16 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f6f8ff;
+  font-family: "Space Mono", monospace;
+}
+
+.dark body {
+  background-color: #171823;
+  color: #fff;
+}
+
+.colorImg {
+  width: 5px;
+  height: 5px;
 }
